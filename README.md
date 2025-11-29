@@ -119,7 +119,7 @@ scan_users:
     - chmod +x scan.sh
 
   script:
-    - echo "🚀 Running USER scanner..."
+    - echo "Run USER scanner..."
     - ./scan.sh
 
   artifacts:
