@@ -13,7 +13,7 @@ add_result() {
     local project="$1"
     local status="$2"
     local user_value="$3"
-
+r
     jq ". += [{\"project\":\"$project\",\"status\":\"$status\",\"user\":\"$user_value\"}]" \
         "$OUTPUT_FILE" > tmp.json && mv tmp.json "$OUTPUT_FILE"
 }
