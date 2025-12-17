@@ -1,7 +1,5 @@
 # Dockerfile USER Checker
 
----
-
 ## steps
 
 - Scans **all repos** inside a GitLab group  
