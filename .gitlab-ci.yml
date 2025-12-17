@@ -9,7 +9,7 @@ scan_users:
     - chmod +x scan.sh
 
   script:
-    - echo "🚀 Running USER scanner..."
+    - echo " Running USER scanner..."
     - ./scan.sh
 
   artifacts:
